@@ -77,3 +77,6 @@ Each tickets are identified with the following information:
 
 
 # <a name='useful-things'>Useful things to know</a>
+Backend APIs are avialable for ticket information extraction and PDF seperation. Please refer to [[Backend API|Backend API]] for usage of APIs
+
+

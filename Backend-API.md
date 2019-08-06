@@ -4,11 +4,9 @@
 Table of contents
 =================
 
-<!--ts-->
-1. [View Tickets With Different Severity](Backend API#view-tickets-with-different-severity)
-2. [Extract Tickets Information Based On Input File](Backend API#extract-tickets-information-based-on-input-file)
-3. [View All Ticket Records](Backend API#view-all-ticket-records)
-<!--te-->
+1. [[View Tickets With Different Severity|Backend API#view-tickets-with-different-severity]]
+2. [[Extract Tickets Information Based On Input File|Backend API#extract-tickets-information-based-on-input-file]]
+3. [[View All Ticket Records|Backend API#view-all-ticket-records]]
 
 # View Tickets With Different Severity
 ### Get the total ticket with high severity in all time.

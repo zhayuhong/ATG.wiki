@@ -95,7 +95,7 @@ send a GET request to /save with two files (PDF and CSV), expect the following:
 ```
 
 #  View All Ticket Records
-send a GET request to /save, expect the following: 
+send a GET request to /search, expect the following: 
 ```
 {
     "error": "Success",

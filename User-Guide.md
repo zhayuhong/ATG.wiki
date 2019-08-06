@@ -48,11 +48,32 @@ User are required to also upload these two files:
 1. Report: A .csv version of Synopsis report
 2. PDF Report: A .pdf version of Synopsis report
 
-All fields and files are required. If any of them is left empty, the platform will pop up a error message.
+All fields and files are required. If any of them is left empty, the platform will pop up a error message and prevent next action.
 
 
 # <a name='confirmations-page'>Confirmations Page</a>
+This pages shows you the extracted ticket information from .csv Synopsis report. Each ticket is given a Ticket ID in the format of 'vln-Application_name-01' etc. Then it asks user to enter the PDF page associated with each ticket.
+
+User are required to enter the following information:
+1. PDF pages: enter the PDF pages that contains information about each ticket.
+
+All inputs are required. If any of them is left empty, the platform will pop up a error message and prevent next action.
+
 
 # <a name='History-page'>History Page</a>
+This pages shows you all tickets created.
+
+Each tickets are identified with the following information:
+1. Ticket ID: Ticket ID of the ticket
+2. Team Name: Name of the team that was assigned to this ticket
+3. Findings: A brief description of Ticket issue
+4. Description: A detailed description of the Ticket issue
+5. Update Time: The last updated time 
+6. Severity: The severity level of the ticket. The severity are identified using colors:
+	a. Green: Minimal Severity
+	a. Green: Minimal Severity
+	a. Green: Minimal Severity
+	a. Green: Minimal Severity
+
 
 # <a name='useful-things'>Useful things to know</a>

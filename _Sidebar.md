@@ -9,6 +9,6 @@
 8. [[Useful things to know|User Guide#useful-things]]
 
 ### [[Backend API|Backend API]]
-1. [View Tickets With Different Severity](#view-tickets-with-different-severity)
-2. [Extract Tickets Information Based On Input File](#extract-tickets-information-based-on-input-file)
-3. [View All Ticket Records](#view-all-ticket-records)
+1. [View Tickets With Different Severity](Backend API#view-tickets-with-different-severity)
+2. [Extract Tickets Information Based On Input File](Backend API#extract-tickets-information-based-on-input-file)
+3. [View All Ticket Records](Backend API#view-all-ticket-records)

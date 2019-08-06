@@ -24,8 +24,10 @@ This is the layer design for our platform 1. A web interface is implemented usin
 
 
 # <a name='installing-atg'>Installing ATG</a>
-Download plugin code from Github [here](https://github.com/). 
+Download code from Github [here](https://github.com/). 
 
+
+# <a name='start-atg'>Start ATG</a>
 Go to the folder ATG and type the following to start the frontend
 ```
 npm start
@@ -35,9 +37,19 @@ Then go to the folder ATG/backend and type the following to start the backend
 node index.js
 ```
 
-# <a name='start-atg'>Start ATG</a>
-
 # <a name='upload-file-page'>Upload File Page</a>
+This pages allows you to upload the file and enter the required information for ticket generation.
+
+User are required to enter these two fields:
+1. Team Assign To: The Team Name that the Synopsis report is assigned to
+2. Application Name: the Application Name that the Synopsis report is related to
+
+User are required to also upload these two files:
+1. Report: A .csv version of Synopsis report
+2. PDF Report: A .pdf version of Synopsis report
+
+All fields and files are required. If any of them is left empty, the platform will pop up a error message.
+
 
 # <a name='confirmations-page'>Confirmations Page</a>
 

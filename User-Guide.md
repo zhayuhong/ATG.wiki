@@ -70,10 +70,10 @@ Each tickets are identified with the following information:
 4. Description: A detailed description of the Ticket issue
 5. Update Time: The last updated time 
 6. Severity: The severity level of the ticket. The severity are identified using colors:
-	a. Green: Minimal Severity
-	a. Green: Minimal Severity
-	a. Green: Minimal Severity
-	a. Green: Minimal Severity
+	1. Green: Minimal Severity
+	2. Yellow: Low Severity
+	3. Orange: Medium Severity
+	4. Red: High Severity
 
 
 # <a name='useful-things'>Useful things to know</a>

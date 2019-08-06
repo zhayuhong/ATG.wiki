@@ -8,15 +8,7 @@
 7. [[Display options|User Guide#display-options]]
 8. [[Useful things to know|User Guide#useful-things]]
 
-### [[Manager Guide|Manager Guide]]
-1. [[Installing RG2|Installation]]
-2. [[Using the RG2 Manager|Using the RG2 Manager]]
-3. [[Map File Guidance|Map Files]]
-4. [[Adding Splitsbrowser Integration|SplitsBrowser Integration]]
-5. [[Georeferencing Maps|Georeferencing Maps]]
-6. [[Setting up Relays|Setting up Relays]]
-7. [[Language Configuration|Language Configuration]] 
-8. [[Events with no Results or Split Times|Events with no Results or Split Times]]
-9. [[Security and Caching|Security and Caching]]
-10. [[Adding a new routegadget.co.uk site|Adding a new routegadget.co.uk site]]
-11. [[Timed out road crossings and adjusted splits|Timed out road crossings and adjusted splits]]
+### [[Backend API|Backend API]]
+1. [View Tickets With Different Severity](#view-tickets-with-different-severity)
+2. [Extract Tickets Information Based On Input File](#extract-tickets-information-based-on-input-file)
+3. [View All Ticket Records](#view-all-ticket-records)

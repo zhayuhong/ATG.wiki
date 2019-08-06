@@ -18,14 +18,18 @@ Previously, ticket manager has to manually extract all information from Synopsis
 
 # <a name='architecture-design'>Architecture Design</a>
 ### Layer Design
-This is the layer design for our platform 1. A web interface is implemented using React and node.js. They are being chosen because they are powerful front end tools that is able to produce sophisticated front end functions and designs. Web interface will communicate with service layer functions for history management and information extraction using express.js framework. We uses express.js framework because it is good at handling different forms of data transfer. Finally, the ticket information are transfered in and out of the database by data access layer. We chose Mysql database to store the ticket information.
 This is the layer design for our platform 1. A web interface is implemented using React and node.js. They are being chosen because they are powerful front end tools that is able to produce sophisticated front end functions and designs. Web interface will communicate with service layer functions for history management and information extraction using express.js framework. We uses express.js framework because it is good at handling different forms of data transfer. Finally, the ticket information are transferred in and out of the database by data access layer. We chose Mysql database to store the ticket information.
+
 <img src="https://github.com/zhayuhong/ATG/blob/master/public/UserGuidePics/Layer.png" width="500">
 
 ### Technic Summary
 1. Node.js, React for frontend implementation
 2. Express.js framework to handle data transfer
-@@ -28,17 +31,24 @@ Download code from Github [here](https://github.com/).
+3. Mysql Database for data storage
+
+# <a name='installing-atg'>Installing ATG</a>
+
+Download code from Github [here](https://github.com/).
 
 
 # <a name='start-atg'>Start ATG</a>
@@ -50,8 +54,15 @@ This pages allows you to upload the file and enter the required information for 
 <img src="https://github.com/zhayuhong/ATG/blob/master/public/UserGuidePics/Upload.png" width="660">
 
 User are required to enter these two fields:
+
 1. Team Assign To: The Team Name that the Synopsis report is assigned to
-@@ -53,16 +63,22 @@ All fields and files are required. If any of them is left empty, the platform wi
+2. Application Name: the Application Name that the Synopsis report is related to
+
+User are required to also upload these two files:
+
+1. Report: A .csv version of Synopsis report
+2. PDF Report: A .pdf version of Synopsis report
+All fields and files are required. If any of them is left empty, the platform will pop up a error message and prevent next action.
 
 # <a name='confirmations-page'>Confirmations Page</a>
 This pages shows you the extracted ticket information from .csv Synopsis report. Each ticket is given a Ticket ID in the format of 'vln-Application_name-01' etc. Then it asks user to enter the PDF page associated with each ticket.
@@ -75,10 +86,16 @@ This pages shows you all tickets created.
 Each tickets are identified with the following information:
 1. Ticket ID: Ticket ID of the ticket
 2. Team Name: Name of the team that was assigned to this ticket
-@@ -77,6 +93,6 @@ Each tickets are identified with the following information:
+3. Findings: A brief description of Ticket issue
+4. Description: A detailed description of the Ticket issue
+5. Update Time: The last updated time
+6. Severity: The severity level of the ticket. The severity are identified using colors:
+	1. Green: Minimal Severity
+	2. Yellow: Low Severity
+	3. Orange: Medium Severity
+	4. Red: High Severity
 
 
 # <a name='useful-things'>Useful things to know</a>
 Backend APIs are avialable for ticket information extraction and PDF seperation. Please refer to [[Backend API|Backend API]] for usage of APIs
-Backend APIs are available for ticket information extraction and PDF separation. Please refer to [[Backend API|Backend API]] for usage of APIs
 

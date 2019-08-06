@@ -79,7 +79,7 @@ send a GET request to /upload, expect the following:
 The server will return the distribution of tickets update status within 30 days. 
 
 #  Save Input File
-send a GET request to /save, expect the following: 
+send a GET request to /save with two files (PDF and CSV), expect the following: 
 ```
 {
     "error": "Success",
@@ -87,7 +87,8 @@ send a GET request to /save, expect the following:
         {
             "Begin_time": "2019-05-04T20:11:04.799Z",     // in UTC
             "End_time": "2019-06-04T20:11:04.799Z",     // in UTC
-            "file_name": "public/file.csv"
+            "csv_name": "public/file.csv",
+            "pdf_name": "public/file.pdf"
         }
     ]
 }

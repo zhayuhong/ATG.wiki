@@ -71,7 +71,20 @@ send a GET request to /upload, expect the following:
             "Begin_time": "2019-05-04T20:11:04.799Z",     // in UTC
             "End_time": "2019-06-04T20:11:04.799Z",     // in UTC
             "file_name": "file.csv",
-            "tickets_summary": summary_contents
+            "tickets_summary": [
+                {
+                    "team_name": "Highmark Team1",
+                    "ticket_name": "Ticket_1",
+                    "file_name": "public/file.csv"
+                    "submission_date": "2019-06-04T20:11:04.799Z"
+                },
+                {
+                    "team_name": "Highmark Team2",
+                    "ticket_name": "Ticket_2",
+                    "file_name": "public/file.csv"
+                    "submission_date": "2019-06-04T20:11:04.799Z"
+                }
+            ]
         }
     ]
 }
@@ -103,7 +116,18 @@ send a GET request to /search, expect the following:
         {
             "Begin_time": "2019-05-04T20:11:04.799Z",     // in UTC
             "End_time": "2019-06-04T20:11:04.799Z",     // in UTC
-            "result": data
+            "result": [
+                {
+                    "IssueType": "Bug",
+                    "Vulnerability_ID": "VULNERABILITY_1056079737",
+                    "Vulnerability_URL": "https: / /tenv7.bluecrossmnonline.com /find -a -doctor /landing /"
+                    "Summary": "Missing X -XSS -Protection Header",
+                    "Description": "The application server does not set the ''X -XSS -Protection'' header in HTTP responses.",
+                    "Severity": "Minimal",
+                    "Impact": "Not Applicable",
+                    "Recommendation": "The application or the web server should set the X -XSS -Protection header to reduce the likelihood of successful reflected cross -site scripting attacks."
+                }
+            ]
         }
     ]
 }
